@@ -14,8 +14,95 @@ export const EMAIL_ADDRESS = 'aryansharma6745@gmail.com';
 
 export const PROJECTS: Project[] = [
   {
-    id: 'cultpluse',
+    id: 'eeg-bci-research',
+    number: '00',
+    tag: '[NEUROTECH / BCI / RESEARCH PAPER]',
+    title: 'EEG Motor-Imagery Classification — BCI Competition IV 2a',
+    description:
+      'Research study & dual-pipeline implementation investigating whether an earlier training window (2.0–5.0 s, capturing visual-presentation cue onset) improves 4-class motor-imagery decoding over standard post-cue windows (3.0–6.0 s) across subjects A01–A09.',
+    pipelineTitle: 'EEG SIGNAL & FBCSP PIPELINE',
+    pipelineSteps: ['[GDF INGEST 250Hz]', '[EOG REMOVAL]', '[8–30Hz BUTTERWORTH]', '[4-BAND FBCSP]', '[SHRINKAGE LDA]'],
+    techStack: [
+      'Python',
+      'MNE-Python',
+      'NumPy / SciPy',
+      'FBCSP',
+      'Shrinkage LDA',
+      'Statistical Testing',
+    ],
+    githubUrl: 'https://github.com/Aryaa1704/eeg',
+    stars: 4,
+    category: 'ai-agents',
+    metrics: [
+      { label: 'MEAN ACCURACY', value: '58.29% (+15.63 pp)' },
+      { label: 'SIGNIFICANCE', value: 'p = 0.0182 (t = 2.96)' },
+      { label: 'COHEN KAPPA', value: '0.4434 (vs 0.2364)' },
+      { label: 'PEAK SUBJECT', value: '82.22% (A03)' },
+    ],
+    details:
+      'Includes both the FBCSP operational comparison and an IEEE Access-inspired sliding-window analysis with clean artifact-rejected evaluation.',
+  },
+  {
+    id: 'outreach-agent-platform',
     number: '01',
+    tag: '[AI AGENTS / CHROME EXTENSION / OUTREACH]',
+    title: 'Outreach Agent Platform — Dual-Channel Referral Engine',
+    description:
+      'AI-powered job referral and dual-channel outreach platform combining Gmail API, LinkedIn automation, and a custom Chrome Extension for personalized cold outreach, follow-up sequencing, and response tracking.',
+    pipelineTitle: 'DUAL-CHANNEL OUTREACH PIPELINE',
+    pipelineSteps: ['[LEAD DISCOVERY]', '[PROFILE PARSE]', '[LLM PERSONALIZE]', '[GMAIL / LINKEDIN]', '[REPLY TRACKER]'],
+    techStack: [
+      'TypeScript',
+      'React',
+      'Chrome Extension MV3',
+      'Gmail API',
+      'LLM Orchestration',
+      'Node.js',
+    ],
+    githubUrl: 'https://github.com/Aryaa1704/outreach-agent-platform',
+    stars: 3,
+    category: 'ai-agents',
+    metrics: [
+      { label: 'CHANNELS', value: 'GMAIL + LINKEDIN' },
+      { label: 'EXTENSION', value: 'MANIFEST V3' },
+      { label: 'WORKFLOW', value: 'AUTOMATED FOLLOW-UP' },
+      { label: 'TARGETING', value: 'ROLE-AWARE CONTEXT' },
+    ],
+    details:
+      'Built to streamline high-signal referral outreach with context-aware message synthesis and unified tracking.',
+  },
+  {
+    id: 'synkrocast',
+    number: '02',
+    tag: '[SYSTEMS / SCHEDULING ENGINE / OPEN SOURCE]',
+    title: 'SynkroCast — Social Media Publishing & Scheduling Engine',
+    description:
+      'Open-source multi-platform social media publishing and scheduling engine designed for reliable, queue-driven content distribution, media formatting, and automated dispatch across channels.',
+    pipelineTitle: 'PUBLISHING DISPATCH PIPELINE',
+    pipelineSteps: ['[CONTENT QUEUE]', '[MEDIA VALIDATE]', '[CRON SCHEDULER]', '[PLATFORM ADAPTER]', '[PUBLISH RECEIPT]'],
+    techStack: [
+      'TypeScript',
+      'Node.js',
+      'Queue Workers',
+      'REST APIs',
+      'PostgreSQL',
+      'Docker',
+    ],
+    githubUrl: 'https://github.com/Aryaa1704/synkrocast',
+    stars: 3,
+    category: 'backend-cloud',
+    metrics: [
+      { label: 'ARCHITECTURE', value: 'QUEUE-DRIVEN' },
+      { label: 'DISPATCH', value: 'MULTI-PLATFORM' },
+      { label: 'RELIABILITY', value: 'RETRY & IDEMPOTENCY' },
+      { label: 'LICENSE', value: 'OPEN SOURCE' },
+    ],
+    details:
+      'Engineered with decoupled platform adapters and deterministic scheduling queues.',
+  },
+  {
+    id: 'cultpluse',
+    number: '03',
     tag: '[FITNESS TECH / REACT / FULL-STACK PLATFORM]',
     title: 'CultPulse (CultPlus) — Fitness Ecosystem & Studio Workouts',
     description:

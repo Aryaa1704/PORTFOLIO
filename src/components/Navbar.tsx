@@ -40,8 +40,9 @@ export default function Navbar({ activeSection, onNavigate }: NavbarProps) {
   }, []);
 
   const navLinks = [
-    { id: 'work', label: 'WORK' },
     { id: 'about', label: 'ABOUT' },
+    { id: 'research', label: 'RESEARCH' },
+    { id: 'work', label: 'WORK' },
     { id: 'stack', label: 'STACK' },
     { id: 'blueprint', label: 'BLUEPRINT' },
     { id: 'experiments', label: 'EXPERIMENTS' },
